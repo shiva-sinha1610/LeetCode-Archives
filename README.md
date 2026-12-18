@@ -1,83 +1,71 @@
-⚡ LEETCODE ARCHIVES
+⚡ LeetCode Archives
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2000&pause=700&color=00F7FF&center=true&vCenter=true&width=750&lines=THINK+%E2%9A%A1+CODE+%E2%9A%A1+OPTIMIZE;MASTERING+DSA+WITH+C%2B%2B;CONSISTENCY+IS+THE+KEY" /><br/>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<div align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&duration=2500&pause=900&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+My+LeetCode+Journey;Consistency+%3E+Perfection;Learning+DSA+One+Problem+at+a+Time;Turning+Logic+Into+Code+%F0%9F%9A%80" /><br/><img src="https://capsule-render.vercel.app/api?type=blur&height=100&color=gradient&text=CODE%20%7C%20SOLVE%20%7C%20REPEAT&fontColor=ffffff&fontSize=25&animation=twinkling&fontAlignY=55" width="100%"/></div>👨‍💻 About This Repository
 
-⚡ THE JOURNEY OF A PROBLEM SOLVER
+Welcome to my LeetCode Archives!
 
-<img src="https://img.shields.io/badge/C%2B%2B-00F7FF?style=for-the-badge&logo=cplusplus&logoColor=black"/>
-<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/DSA-9B59FF?style=for-the-badge"/></div>---
+This repository documents my journey of learning Data Structures and Algorithms through consistent problem-solving.
 
-⚡ ABOUT THIS REPOSITORY
+Here, I upload my solutions, explore different approaches, and improve my problem-solving skills one question at a time.
 
-Welcome to my LeetCode Archives.
+🎯 My Goals
 
-A dedicated space where I document my journey of mastering Data Structures and Algorithms using C++.
+- 🚀 Strengthen Data Structures and Algorithms.
+- 🧠 Improve logical and analytical thinking.
+- ⚡ Learn optimized approaches.
+- 📈 Maintain consistency in problem-solving.
+- 💻 Prepare for coding interviews and placements.
 
-Every solution represents a new concept learned, a problem understood, and another step towards becoming a better software developer.
+🛠️ Tech Stack
 
-🚀 MY MISSION
-
-- Master Data Structures and Algorithms.
-- Develop strong problem-solving abilities.
-- Write clean and optimized C++ code.
-- Understand algorithmic efficiency.
-- Prepare for Software Development Internships and Placements.
-- Build consistency through daily practice.
-
-🛠️ TECHNOLOGY STACK
-
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" />
-</p>📊 PROBLEM SOLVING STATISTICS
+</p>📂 Repository Structure
 
-LEVEL| SOLVED
-🟢 EASY| 0
-🟡 MEDIUM| 0
-🔴 HARD| 0
-⚡ TOTAL| 0
-
-📂 REPOSITORY STRUCTURE
-
-⚡ LeetCode-Archives
+LeetCode-Archives/
 │
-├── 🟢 Easy
-├── 🟡 Medium
-├── 🔴 Hard
+├── README.md
 │
-├── 📚 Topics
-│   ├── Arrays
-│   ├── Strings
-│   ├── LinkedList
-│   ├── Stack
-│   ├── Queue
-│   ├── Trees
-│   ├── Graphs
-│   └── DynamicProgramming
+├── 0001-two-sum/
+│   └── 0001-two-sum.cpp
 │
-└── README.md
+├── 0002-add-two-numbers/
+│   └── 0002-add-two-numbers.cpp
+│
+└── More problems coming...
 
-🧠 MY PROBLEM-SOLVING APPROACH
+📊 Problem-Solving Progress
 
-1. Understand the problem deeply.
-2. Develop a brute-force solution.
-3. Optimize the algorithm.
-4. Analyze time and space complexity.
-5. Test edge cases.
-6. Document the final solution.
+Metric| Progress
+Platform| LeetCode
+Primary Language| C++
+Focus| Data Structures & Algorithms
+Approach| Consistent Learning
+Goal| Become Placement Ready
 
-🎯 CURRENT FOCUS
+🧩 Topics I'm Exploring
 
-DATA STRUCTURES + ALGORITHMS + CONSISTENCY
+- Arrays & Strings
+- Searching & Sorting
+- Two Pointers
+- Binary Search
+- Linked Lists
+- Stack & Queue
+- Trees & Graphs
+- Dynamic Programming
 
-Learning every day. Improving every solution. Building skills for the future.
+⚡ My Coding Philosophy
 
----
+«"Small progress every day leads to big results."»
 
-<div align="center">⚡ CODE. LEARN. REPEAT. ⚡
+I believe consistency matters more than perfection. Every problem solved is another step towards becoming a better programmer.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=9B59FF&center=true&vCenter=true&width=600&lines=ONE+PROBLEM+AT+A+TIME;NEVER+STOP+IMPROVING;BUILT+WITH+C%2B%2B" />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔗 Connect With Me
 
-Consistency beats motivation.
+<p align="center">
+<a href="https://github.com/shiva-sinha1610">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=twinkling"/>⚡ KEEP LEARNING. KEEP SOLVING. KEEP GROWING. ⚡
 
 </div>
