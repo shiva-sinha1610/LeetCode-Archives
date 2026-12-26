@@ -60,7 +60,7 @@ Goal| Become Placement Ready
 
 I believe consistency matters more than perfection. Every problem solved is another step towards becoming a better programmer.
 
-🔗 Connect With Me
+🔗 Connect With Me on social media
 
 <p align="center">
 <a href="https://github.com/shiva-sinha1610">
